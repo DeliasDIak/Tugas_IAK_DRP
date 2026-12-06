@@ -1,0 +1,8 @@
+﻿kpi,nilai,keterangan
+Total tim peserta,11,jumlah tim
+Total game dimainkan,71,jumlah game (game_played tim / 2)
+Rata-rata durasi game (menit),32.5,rata-rata antar tim
+Rata-rata kills per menit (kedua tim),1.03,tingkat agresivitas turnamen
+Tim dengan win rate tertinggi (min 10 game),T1,71.4% win rate
+Pemain dengan KDA tertinggi (min 5 game),Knight,KDA 7.2
+Champion dengan pick+ban rate tertinggi,Vi,71.8% pick+ban
